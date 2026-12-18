@@ -1,0 +1,19 @@
+# [Quibby](https://quibby.fun/)
+
+Six free party games for one shared phone. Each includes printable cards, a timer, scoring and a worked example.
+
+![Three Quibby characters celebrating a game night](../social.png)
+
+## Choose a game by group size
+
+| Group | Try | First move |
+| --- | --- | --- |
+| Two | [Same Wavelength](https://quibby.fun/same-wavelength/) | Say the same answer on the count of three. |
+| Three | [Pitch Switch](https://quibby.fun/pitch-switch/) | Sell a strange invention to an unlikely customer. |
+| Four or more | [Silent Chaos](https://quibby.fun/silent-chaos/) | Act out a character and an action at once. |
+
+For smaller rooms, try [18 seated charades prompts](https://quibby.fun/seated-charades/). For an odd group, use the [three-person rotation](https://quibby.fun/charades-for-three/).
+
+## Run locally
+
+Serve this repository as static files with `python -m http.server 8000` and open http://localhost:8000/. The game logic lives in `app.js`. Each game page holds its own prompt data. Scores reset on reload.

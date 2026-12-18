@@ -1,7 +1,13 @@
 const $=id=>document.getElementById(id)
-if($('random'))$('random').onclick=()=>{
+for(const id of['random','random2'])if($(id))$(id).onclick=()=>{
  const cards=document.querySelectorAll('.game')
  location.href=cards[Math.floor(Math.random()*cards.length)].href
+}
+if($('splash')){
+ const end=()=>{document.body.classList.add('sp-done');try{sessionStorage.setItem('qsplash','1')}catch(e){}}
+ let seen=false;try{seen=sessionStorage.getItem('qsplash')}catch(e){}
+ if(seen)document.body.classList.add('sp-done')
+ else{$('splash').addEventListener('animationend',e=>{if(e.animationName==='spOut')end()});$('splash').onclick=end;addEventListener('keydown',end,{once:true})}
 }
 if($('draw')){
  const {a,b,t,p,m}=JSON.parse($('data').textContent)

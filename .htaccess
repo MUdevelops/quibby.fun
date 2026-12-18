@@ -1,6 +1,8 @@
 ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
+RewriteCond %{THE_REQUEST} \s/+[^?\s]*index\.html[?\s] [NC]
+RewriteRule ^([a-z0-9-]+/)?index\.html$ https://quibby.fun/$1 [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://quibby.fun%{REQUEST_URI} [R=301,L,NE]
 </IfModule>

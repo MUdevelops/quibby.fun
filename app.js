@@ -27,4 +27,24 @@ if($('draw')){
  }
  $('reset').onclick=reset;$('timed').onchange=()=>{if(n)reset()}
  document.addEventListener('visibilitychange',()=>{if(run)tick()})
+ function addPlayer(){
+  const i=$('scores').childElementCount+1,row=document.createElement('div')
+  row.className='row'
+  row.innerHTML='<input maxlength="28" aria-label="Player '+i+' name" value="Player '+i+'"><button aria-label="Subtract from player '+i+'">−</button><output>0</output><button aria-label="Add to player '+i+'">+</button>'
+  const [minus,plus]=row.querySelectorAll('button'),score=row.querySelector('output')
+  minus.onclick=()=>score.value=Math.max(0,Number(score.value)-1)
+  plus.onclick=()=>score.value=Number(score.value)+1
+  $('scores').append(row);$('add').disabled=i>=12
+ }
+ addPlayer();addPlayer();$('add').onclick=addPlayer
+ $('print').onclick=()=>{
+  const cards=a.flatMap(x=>b.map(y=>p+x+m+y)),grid=document.createElement('div')
+  $('paper').replaceChildren(document.querySelector('h1').cloneNode(true),document.querySelector('.rules p').cloneNode(true),grid)
+  for(let i=0;i<12;i++){
+   const item=document.createElement('span')
+   item.textContent=cards.splice(Math.floor(Math.random()*cards.length),1)[0]
+   grid.append(item)
+  }
+  window.print()
+ }
 }

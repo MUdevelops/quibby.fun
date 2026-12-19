@@ -11,6 +11,8 @@ Six free party games for one shared phone. Each includes printable cards, a time
 | Two | [Same Wavelength](https://quibby.fun/same-wavelength/) | Say the same answer on the count of three. |
 | Three | [Pitch Switch](https://quibby.fun/pitch-switch/) | Sell a strange invention to an unlikely customer. |
 | Four or more | [Silent Chaos](https://quibby.fun/silent-chaos/) | Act out a character and an action at once. |
+| Five | [Five-player scorecard](https://quibby.fun/charades-for-five/) | Rotate partners so each pair plays once. |
+| Four to six | [Reverse charades](https://quibby.fun/reverse-charades/) | Draw a scene or print 18 cards for the group. |
 
 For smaller rooms, try [18 seated charades prompts](https://quibby.fun/seated-charades/). For an odd group, use the [three-person rotation](https://quibby.fun/charades-for-three/).
 

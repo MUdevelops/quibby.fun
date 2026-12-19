@@ -107,3 +107,8 @@ body.sp-done #splash{display:none}
 @media(max-width:850px){.steps,.occ{grid-template-columns:repeat(2,1fr)}.sizes p{min-height:0}.feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:585px){.steps,.occ,.feats{grid-template-columns:1fr}.marquee span{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.marquee div{animation:none}}
+#clock-controls:not([hidden]){display:flex;align-items:center;justify-content:center;gap:12px;margin:0 auto 20px}
+#clock-controls #timer{min-height:0;min-width:3.4em;line-height:1.2;font-size:clamp(20px,4vw,26px);font-variant-numeric:tabular-nums}
+#clock-controls button{width:44px;height:44px;min-height:44px;flex:none;padding:0;background:var(--bg);color:var(--ink);font:800 26px/1 Body,Arial,sans-serif;box-shadow:2px 3px var(--ink);touch-action:manipulation}
+#clock-controls button:disabled{opacity:.45;cursor:default;box-shadow:none}
+#clock-controls button:active:not(:disabled){transform:translate(2px,3px);box-shadow:none}

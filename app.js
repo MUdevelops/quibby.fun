@@ -11,10 +11,29 @@ if($('splash')){
 }
 if($('draw')){
  const {a,b,t,p,m}=JSON.parse($('data').textContent)
- let deck=[],n=0,run,until,left,last
+ let deck=[],n=0,run,until,left=t*1000,last,duration=t
+ const minimum=Math.min(t,15)
  function stop(){clearInterval(run);run=null}
- function show(){ $('timer').textContent=$('timed').checked?(left?Math.ceil(left/1000)+'s':'Time’s up!'):'' }
- function reset(){stop();left=t*1000;$('start').hidden=!$('timed').checked;$('start').textContent='Start timer';$('reset').hidden=true;show()}
+ function show(){
+  $('clock-controls').hidden=!$('timed').checked
+  $('timer').textContent=left?Math.ceil(left/1000)+'s':'Time’s up!'
+  $('less-time').disabled=duration<=minimum || (left>0 && left<=Math.min(15,duration-minimum)*1000)
+ }
+ function reset(){stop();left=duration*1000;$('start').hidden=!n||!$('timed').checked;$('start').textContent='Start timer';$('reset').hidden=true;show()}
+ function adjust(direction){
+  if(run)tick()
+  const next=direction>0?(Math.floor(duration/15)+1)*15:Math.max(minimum,(Math.ceil(duration/15)-1)*15)
+  const delta=(next-duration)*1000
+  if(left && left+delta<=0)return
+  duration=next
+  if(!left){reset();return}
+  left+=delta
+  if(run)until+=delta
+  show()
+ }
+ $('less-time').onclick=()=>adjust(-1)
+ $('more-time').onclick=()=>adjust(1)
+ show()
  function tick(){left=Math.max(0,until-Date.now());show();if(!left){stop();$('start').textContent='Play again'}}
  $('draw').onclick=()=>{
   if(!deck.length){
@@ -28,10 +47,10 @@ if($('draw')){
  }
  $('start').onclick=()=>{
   if(run){tick();stop();if(left)$('start').textContent='Resume';return}
-  if(!left)left=t*1000
+  if(!left)left=duration*1000
   until=Date.now()+left;run=setInterval(tick,100);tick();$('start').textContent='Pause';$('reset').hidden=false
  }
- $('reset').onclick=reset;$('timed').onchange=()=>{if(n)reset()}
+ $('reset').onclick=reset;$('timed').onchange=reset
  document.addEventListener('visibilitychange',()=>{if(run)tick()})
  function addPlayer(){
   const i=$('scores').childElementCount+1,row=document.createElement('div')

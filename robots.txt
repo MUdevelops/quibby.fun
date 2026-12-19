@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://quibby.fun/sitemap.xml
+Sitemap: https://mudevelops.github.io/quibby.fun/sitemap.xml

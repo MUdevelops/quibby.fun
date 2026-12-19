@@ -16,6 +16,11 @@ Six free party games for one shared phone. Each includes printable cards, a time
 
 For smaller rooms, try [18 seated charades prompts](https://quibby.fun/seated-charades/). For an odd group, use the [three-person rotation](https://quibby.fun/charades-for-three/).
 
+## Short rounds
+
+- [Name five things in 15 seconds](https://quibby.fun/name-five-things/) includes 18 prompts and hidden example answers.
+- [30-second debate topics](https://quibby.fun/30-second-debate/) includes 12 motions, two sides and a judge’s scorecard.
+
 ## Run locally
 
 Serve this repository as static files with `python -m http.server 8000` and open http://localhost:8000/. The game logic lives in `app.js`. Each game page holds its own prompt data. Scores reset on reload.

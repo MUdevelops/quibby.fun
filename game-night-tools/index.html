@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Party game finder and random team picker | Quibby</title><meta content="Choose a game by group size and noise level. Shuffle players into two teams, pick a starting player or assign a rotating judge for an odd group." name="description"/><meta content="ca-pub-7803836323354380" name="google-adsense-account"/><link href="https://quibby.fun/game-night-tools/" rel="canonical"/><meta content="Party game finder and random team picker" property="og:title"/><meta content="article" property="og:type"/><meta content="https://quibby.fun/game-night-tools/" property="og:url"/><meta content="Choose a game by group size and noise level. Shuffle players into two teams, pick a starting player or assign a rotating judge for an odd group." property="og:description"/>
+<meta content="Quibby" property="og:site_name"/><meta content="https://quibby.fun/social.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+<link href="../icon.svg" rel="icon"/><link as="font" crossorigin="" href="../bricolage-grotesque.woff2" rel="preload" type="font/woff2"/><link href="../style.css?v=2c6c848cdaf2" rel="stylesheet"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "Party game finder and random team picker", "description": "Choose a game by group size and noise level. Shuffle players into two teams, pick a starting player or assign a rotating judge for an odd group.", "url": "https://quibby.fun/game-night-tools/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Quibby", "url": "https://quibby.fun/"}, "headline": "Party game finder and random team picker", "author": {"@type": "Organization", "name": "Quibby", "url": "https://quibby.fun/"}, "isPartOf": {"@type": "WebSite", "name": "Quibby", "url": "https://quibby.fun/"}}</script><script defer="" src="../app.js?v=532d4d21abb7"></script><style>
+.worksheet{padding:clamp(14px,3vw,28px);border:1px solid currentColor;border-radius:20px;background:#fff;color:#20202a;margin:30px 0;scroll-margin-top:95px}
+.worksheet h2{margin:0 0 12px;font-size:1.45rem}
+.worksheet label{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px;cursor:pointer}
+.worksheet .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-top:1px solid #ddd;padding:12px 0}
+.worksheet input[type=checkbox]{width:22px;height:22px;margin:0;accent-color:#6442c5}
+.worksheet input[type=text]{width:100%;min-width:0;box-sizing:border-box;font:16px monospace;padding:10px 6px;border:1px solid #74727d;border-radius:8px;background:white;color:#20202a}
+.worksheet .times label{display:block;min-width:0}
+.worksheet output{display:block;background:#eeeafa;color:#382464;padding:14px;border-radius:12px;font-weight:700;margin:12px 0}
+.worksheet button{padding:10px 15px;min-height:44px;color:white;background:#392775;font:inherit;border-radius:10px;cursor:pointer}
+@media(max-width:460px){.worksheet .times{grid-template-columns:1fr}.worksheet label{font-size:14px}}
+@media print{.worksheet button{display:none}.worksheet{break-inside:avoid}}
+</style></head>
+<body data-page="game-night-tools"><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="logo" href="../"><img alt="" height="38" src="../icon.svg" width="38"/>Quibby</a><nav><a href="../#library">Games</a><a href="../#guides">Guides</a><a href="../about/">About</a></nav></div></header>
+<main id="main"><article><a class="back" href="../">← Quibby home</a><h1>Party game finder and random team picker</h1><p class="lead">Choose a game by group size and noise level. Shuffle players into two teams, pick a starting player or assign a rotating judge for an odd group.</p>
+<div class="qtool"><h2>Find a game</h2><label>People playing <select id="count"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></label>
+<label>Room <select id="room"><option>Quiet</option><option>Talking is fine</option></select></label><p><a href="../party-games-for-two/" id="suggest">Two-player games</a></p></div>
+<div class="qtool"><h2>Random team picker</h2><label>First names or nicknames, separated by commas<input id="players" maxlength="240" placeholder="Ali, Mo, Kai, Jo, Zee" type="text"/></label><button id="mix">Shuffle teams</button><button id="pick">Pick one player</button><output aria-live="polite" id="result"></output></div>
+<script>(()=>{const el=id=>document.getElementById(id),c=el("count"),r=el("room"),a=el("suggest"),o=el("result");
+function choose(){let n=+c.value;let [slug,text]=r.selectedIndex===0?(n===2?["same-wavelength","Same Wavelength"]:n===3?["seated-charades","Seated charades"]:["silent-chaos","Silent Chaos"]):n>6?["office-icebreakers","Icebreakers in pairs"]:["party-games-for-"+["","","two","three","four","five","six"][n],n+"-player games"];a.href="../"+slug+"/";a.textContent=text+" →"}c.onchange=r.onchange=choose;choose();
+function mix(one){let names=el("players").value.split(",").map(n=>n.trim()).filter(Boolean);
+if(!names.length)names=Array.from({length:+c.value},(_,i)=>"Seat "+(i+1));
+if(names.length<2||names.length>12||new Set(names.map(n=>n.toLowerCase())).size!==names.length){o.textContent="Use 2 to 12 different names.";return}
+for(let i=names.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[names[i],names[j]]=[names[j],names[i]]}
+if(one){o.textContent="First player · "+names[0];return}
+const judge=names.length%2?names.pop():null;
+o.textContent="Team A · "+names.slice(0,names.length/2).join(", ")+" / Team B · "+names.slice(names.length/2).join(", ")+(judge?" / Judge · "+judge:"")}
+el("mix").onclick=()=>mix(false);el("pick").onclick=()=>mix(true)})()</script>
+<h2>How to split the table</h2><p>Leave the name field empty to use the seat count above. Otherwise the picker uses your list. Give players with matching names different nicknames. The names stay in this tab. For a group larger than eight, split into smaller tables before running the office activity.</p>
+<p>With seven seats, the picker makes two teams of three and assigns a judge. For a fair series, move the judge role one seat clockwise after each round. A fresh random shuffle can give the same person two turns in a row.</p>
+<h2>Want everyone to partner once?</h2><p>Use a fixed schedule for <a href="../party-games-for-four/">four seats</a> or <a href="../party-games-for-five/">five seats</a>. For six players, play <a href="../party-games-for-six/">two teams of three</a>. Keep score on the <a href="../party-game-timer/">two-team timer</a>.</p><hr/><a href="../#guides">More hosting guides →</a></article></main><footer><div class="wrap"><a class="logo" href="../"><img alt="" height="38" src="../icon.svg" width="38"/>Quibby</a><a href="../about/">About &amp; contact</a><a href="../privacy/">Privacy</a><span>© 2026 Quibby</span></div></footer>
+<script id="data" type="application/json">null</script></body></html>

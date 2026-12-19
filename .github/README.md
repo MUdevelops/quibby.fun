@@ -33,6 +33,16 @@ For smaller rooms, try [18 seated charades prompts](https://quibby.fun/seated-ch
 | [Last Word Relay](https://quibby.fun/last-word-relay/) | 2+ | Start with the previous speaker's final word. |
 | [Pocket Prototype](https://quibby.fun/pocket-prototype/) | 3+ | Invent a solution using one object. |
 
+## Host a game at the table
+
+[Find a game and shuffle teams](https://quibby.fun/game-night-tools/) or start a [silent countdown with a scoreboard](https://quibby.fun/party-game-timer/). Draw from [60 secret words](https://quibby.fun/random-word-generator/) or [18 seated charades prompts](https://quibby.fun/seated-charades/).
+
+- [Three players](https://quibby.fun/party-games-for-three/) take turns pitching, buying and judging.
+- [Four players](https://quibby.fun/party-games-for-four/) try every partner in three rounds.
+- [Five players](https://quibby.fun/party-games-for-five/) rotate the judge without repeating a pair.
+- [Six players](https://quibby.fun/party-games-for-six/) split into teams for a guessing match.
+- Try [restaurant games](https://quibby.fun/restaurant-games/) while waiting for food or [office icebreakers](https://quibby.fun/office-icebreakers/) without personal questions.
+
 ## Short rounds
 
 - [Name five things in 15 seconds](https://quibby.fun/name-five-things/) includes 18 prompts and hidden example answers.

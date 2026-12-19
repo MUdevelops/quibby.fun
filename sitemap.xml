@@ -1,8 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://quibby.fun/</loc>
     <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://quibby.fun/social.png</image:loc></image:image>
+    <image:image><image:loc>https://quibby.fun/assets/art/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://quibby.fun/assets/art/cta.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://quibby.fun/30-second-debate/</loc>
@@ -10,6 +13,7 @@
   </url>
   <url>
     <loc>https://quibby.fun/about/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://quibby.fun/alibi-club/</loc>
@@ -57,6 +61,7 @@
   </url>
   <url>
     <loc>https://quibby.fun/party-games-for-two/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://quibby.fun/pitch-switch/</loc>
@@ -72,6 +77,7 @@
   </url>
   <url>
     <loc>https://quibby.fun/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://quibby.fun/question-loop/</loc>
@@ -79,6 +85,7 @@
   </url>
   <url>
     <loc>https://quibby.fun/quiet-party-games/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://quibby.fun/reverse-charades/</loc>
@@ -116,4 +123,13 @@
     <loc>https://quibby.fun/wrong-turn/</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
+  <url><loc>https://quibby.fun/party-games-for-three/</loc></url>
+  <url><loc>https://quibby.fun/party-games-for-four/</loc></url>
+  <url><loc>https://quibby.fun/party-games-for-five/</loc></url>
+  <url><loc>https://quibby.fun/restaurant-games/</loc></url>
+  <url><loc>https://quibby.fun/office-icebreakers/</loc></url>
+  <url><loc>https://quibby.fun/party-games-for-six/</loc></url>
+  <url><loc>https://quibby.fun/random-word-generator/</loc></url>
+  <url><loc>https://quibby.fun/party-game-timer/</loc></url>
+  <url><loc>https://quibby.fun/game-night-tools/</loc></url>
 </urlset>

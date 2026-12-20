@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Free browser games without sign-up | Quibby</title><meta content="Play a 15-second word challenge right here, then pick a free party game for two, three or more friends on one phone. No account or app required." name="description"/><meta content="ca-pub-7803836323354380" name="google-adsense-account"/><link href="https://quibby.fun/free-browser-games-no-signup/" rel="canonical"/><meta content="Free browser games without sign-up" property="og:title"/><meta content="article" property="og:type"/><meta content="https://quibby.fun/free-browser-games-no-signup/" property="og:url"/><meta content="Play a 15-second word challenge right here, then pick a free party game for two, three or more friends on one phone. No account or app required." property="og:description"/>
+<meta content="Quibby" property="og:site_name"/><meta content="https://quibby.fun/social.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/>
+<link href="../icon.svg" rel="icon"/><link as="font" crossorigin="" href="../bricolage-grotesque.woff2" rel="preload" type="font/woff2"/><link href="../style.css?v=2c6c848cdaf2" rel="stylesheet"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "Free browser games without sign-up", "description": "Play a 15-second word challenge right here, then pick a free party game for two, three or more friends on one phone. No account or app required.", "url": "https://quibby.fun/free-browser-games-no-signup/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Quibby", "url": "https://quibby.fun/"}, "headline": "Free browser games without sign-up", "author": {"@type": "Organization", "name": "Quibby", "url": "https://quibby.fun/"}, "isPartOf": {"@type": "WebSite", "name": "Quibby", "url": "https://quibby.fun/"}, "datePublished": "2026-12-20"}</script><script defer="" src="../app.js?v=532d4d21abb7"></script><style>
+.worksheet{padding:clamp(14px,3vw,28px);border:1px solid currentColor;border-radius:20px;background:#fff;color:#20202a;margin:30px 0;scroll-margin-top:95px}
+.worksheet h2{margin:0 0 12px;font-size:1.45rem}
+.worksheet label{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px;cursor:pointer}
+.worksheet .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-top:1px solid #ddd;padding:12px 0}
+.worksheet input[type=checkbox]{width:22px;height:22px;margin:0;accent-color:#6442c5}
+.worksheet input[type=text]{width:100%;min-width:0;box-sizing:border-box;font:16px monospace;padding:10px 6px;border:1px solid #74727d;border-radius:8px;background:white;color:#20202a}
+.worksheet .times label{display:block;min-width:0}
+.worksheet output{display:block;background:#eeeafa;color:#382464;padding:14px;border-radius:12px;font-weight:700;margin:12px 0}
+.worksheet button{padding:10px 15px;min-height:44px;color:white;background:#392775;font:inherit;border-radius:10px;cursor:pointer}
+@media(max-width:460px){.worksheet .times{grid-template-columns:1fr}.worksheet label{font-size:14px}}
+@media print{.worksheet button{display:none}.worksheet{break-inside:avoid}}
+</style></head>
+<body data-page="free-browser-games-no-signup"><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><a class="logo" href="../"><img alt="" height="38" src="../icon.svg" width="38"/>Quibby</a><nav><a href="../#library">Games</a><a href="../#guides">Guides</a><a href="../about/">About</a></nav></div></header>
+<main id="main"><article><a class="back" href="../">← Quibby home</a><h1>Free browser games without sign-up</h1>
+<p class="lead">Can you name five things that come in pairs in 15 seconds? Try a round below, solo or with friends. You only need one browser tab.</p>
+<div class="qtool"><h2>Five in a Flash · Quick play</h2>
+<p id="topic">Name five things that come in pairs.</p>
+<div id="qclock" role="timer">15s</div>
+<button id="begin" type="button">Start 15 seconds</button><button id="reveal" type="button">Show examples</button><button id="nextcard" type="button">Next card</button>
+<output aria-live="polite" id="examples"></output></div>
+<script>(()=>{const cards=[
+["come in pairs","Socks, shoes, gloves, earrings, chopsticks"],
+["you can fold","A map, a towel, a letter, a napkin, a paper plane"],
+["make a clicking sound","A pen, a mouse, a camera shutter, a seat belt, a light switch"],
+["have wheels but no engine","A skateboard, a shopping cart, a stroller, a suitcase, a wheelbarrow"],
+["you can see through","A window, a glass, a soap bubble, a lens, a clear umbrella"],
+["you can tie","A shoelace, a ribbon, a scarf, a rope, an apron"],
+["you might find under a sofa","A coin, a toy car, a remote, a crumb, a hair clip"],
+["can float on water","A cork, a leaf, a rubber duck, a raft, an ice cube"],
+["have a lid","A jar, a saucepan, a teapot, a paint can, a lunchbox"],
+["you can roll up","A poster, a rug, a sleeve, a sleeping bag, a yoga mat"]
+];const el=id=>document.getElementById(id),start=el("begin"),clock=el("qclock"),out=el("examples");let i=0,timer;
+function stop(){clearInterval(timer);start.disabled=false;start.textContent="Try again"}
+function finish(){stop();out.textContent="Examples · "+cards[i][1]+"."}
+start.onclick=()=>{out.textContent="";clock.textContent="15s";start.disabled=true;start.textContent="Playing…";const end=performance.now()+15000;
+timer=setInterval(()=>{let left=Math.ceil((end-performance.now())/1000);clock.textContent=left>0?left+"s":"Time’s up!";if(left<=0)finish()},100)};
+el("reveal").onclick=()=>{clock.textContent="Round over";finish()};
+el("nextcard").onclick=()=>{stop();i=(i+1)%cards.length;el("topic").textContent="Name five things that "+cards[i][0]+".";clock.textContent="15s";out.textContent="";start.textContent="Start 15 seconds"};
+})()</script>
+<h2>How to play a round</h2>
+<p>Read the card aloud and start the countdown. Say five different answers before time runs out for one point. The examples show one possible set. If you said “skis” for things that come in pairs, count it even if it’s missing from the examples.</p>
+<p>Playing alone? Try to clear three cards in a row. With friends, let the next player judge close calls and pass the phone after each turn. The ten cards loop back to the first. Open <a href="../five-in-a-flash/">Five in a Flash</a> for more categories, a scoreboard and printable cards.</p>
+<h2>Which browser game fits your group?</h2>
+<h3>Two players · Think alike</h3><p>In <a href="../same-wavelength/">Same Wavelength</a>, you both see the same category. Try “something you’d pack for a rainy day.” Think quietly for ten seconds, then say your picks together. If you both chose an umbrella, you score a point.</p>
+<h3>Three players · Make a sale</h3><p>In <a href="../pitch-switch/">Pitch Switch</a>, one person sells, one buys and the third votes. Try selling a doorbell to someone who lives in a tent. The buyer gets one question during the minute. Swap jobs so everybody gets to pitch.</p>
+<h3>Four or more · Act it out</h3><p>Split into two teams for <a href="../silent-chaos/">Silent Chaos</a>. Only the actor sees the card. Put the phone face down and mime both halves. For a pirate making a smoothie, the team gets one point for spotting the pirate and another for guessing the action.</p>
+<h2>Does everyone need a phone?</h2><p>One phone, tablet or laptop is enough for people in the same room. You can open a game link without entering a name, email address or password. For a hidden card, turn the screen away from the guessers before you draw.</p>
+<h2>Can I keep my score?</h2><p>Scores on game pages reset when you reload. For a longer match, keep the <a href="../party-game-timer/">two-team scoreboard</a> open in a separate tab and write down the final result before closing it.</p>
+<hr/><a href="../#library">Explore all 18 games →</a></article></main><footer><div class="wrap"><a class="logo" href="../"><img alt="" height="38" src="../icon.svg" width="38"/>Quibby</a><a href="../about/">About &amp; contact</a><a href="../privacy/">Privacy</a><span>© 2026 Quibby</span></div></footer>
+<script id="data" type="application/json">null</script></body></html>

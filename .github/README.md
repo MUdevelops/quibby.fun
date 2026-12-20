@@ -4,6 +4,19 @@
 
 ![Three Quibby characters celebrating a game night](../social.png)
 
+## Try a round in 15 seconds
+
+Can you name five things that come in pairs? [Start the browser challenge](https://quibby.fun/free-browser-games-no-signup/) and pass the phone after each turn. Count any five distinct answers that fit. The ten cards include examples so a new group can learn as it plays.
+
+[![Quibby feature cards showing print options, timers and sample rounds](./table-features.png)](https://quibby.fun/)
+
+## A five-minute classroom activity
+
+1. Put students in pairs and open [18 seated charades prompts](https://quibby.fun/seated-charades/). Print the list first if you want a screen-free round.
+2. Give partners 30 seconds each to mime one everyday action. Each partner guesses once per turn.
+3. Repeat with a more complicated scene. Ask pairs which gesture made the action clear.
+4. For a speaking variation, choose a [short debate topic](https://quibby.fun/30-second-debate/) and give each partner one side.
+
 ## Choose a game by group size
 
 | Group | Try | First move |
